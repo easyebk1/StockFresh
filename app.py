@@ -118,14 +118,18 @@ def reset_edit_state() -> None:
 def render_logo() -> None:
     st.markdown(
         """
-<div role="img" aria-label="StockFresh" style="display:flex;align-items:center;gap:14px;max-width:100%;">
-<svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" style="flex:none;">
-<rect width="64" height="64" rx="20" fill="#087f5b"/>
-<path d="M14 25.5 31.5 17 49 25.5 31.5 34 14 25.5Z" fill="#b9f4d0"/>
-<path d="M14 29v12l15.5 7.5v-12L14 29Z" fill="#75d9a1"/>
-<path d="M49 29v12l-15.5 7.5v-12L49 29Z" fill="#e1fae9"/>
-<path d="M36 21c1.5-6 6-9 13-9 0 6-3 10.5-9 12" fill="#35c782"/>
-<path d="M37 24c3-3.5 6-6 10-8" fill="none" stroke="#075b43" stroke-width="1.5" stroke-linecap="round"/>
+<div role="img" aria-label="StockFresh: προϊόντα και ημερομηνίες λήξης" style="display:flex;align-items:center;gap:14px;max-width:100%;">
+<svg aria-hidden="true" width="72" height="72" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" style="flex:none;">
+<rect width="80" height="80" rx="24" fill="#087f5b"/>
+<path d="M13 27 35 16 57 27 35 38 13 27Z" fill="#d8f8e5"/>
+<path d="M13 30v18l20 10V40L13 30Z" fill="#86dfaf"/>
+<path d="M57 30v18L37 58V40l20-10Z" fill="#b7f1cf"/>
+<path d="m24 21.5 22 11" fill="none" stroke="#087f5b" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="43" y="40" width="29" height="30" rx="7" fill="#fff" stroke="#087f5b" stroke-width="2"/>
+<path d="M44 49h27" stroke="#bce9d0" stroke-width="2"/>
+<path d="M51 37v6m13-6v6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="57.5" cy="58.5" r="6.5" fill="none" stroke="#087f5b" stroke-width="2"/>
+<path d="M57.5 54.5v4l3 2" fill="none" stroke="#087f5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 <div style="font-family:system-ui,-apple-system,sans-serif;font-size:clamp(25px,6vw,34px);font-weight:750;letter-spacing:-1.3px;line-height:1.1;white-space:nowrap;"><span>Stock</span><span style="color:#11a66e;">Fresh</span></div>
 </div>
