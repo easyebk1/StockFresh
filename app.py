@@ -116,7 +116,8 @@ def reset_edit_state() -> None:
 
 
 st.set_page_config(page_title="Expiry Tracker", page_icon="📦", layout="wide")
-st.title("📦 Παρακολούθηση ημερομηνιών λήξης προϊόντων")
+st.markdown("## 🥬 StockFresh")
+st.caption("📦 Παρακολούθηση ημερομηνιών λήξης προϊόντων")
 
 init_db()
 
